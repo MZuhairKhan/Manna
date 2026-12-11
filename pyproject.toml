@@ -1,0 +1,22 @@
+[project]
+name = "manna"
+version = "0.1.0"
+description = "Avalanche activity in the two-dimensional stochastic Manna model"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pip>=26.3",
+    "scipy>=1.18.1",
+]
+
+[tool.pyright]
+typeCheckingMode = "strict"
+reportUnknownMemberType = false
+
+[dependency-groups]
+dev = [
+    "scipy-stubs>=1.18.1.1",
+]
